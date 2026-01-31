@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "name": "PUBG Mobile",
+    "icon": "ic_game_pubg",
+    "coupon": "JANUS-PUBG-2024",
+    "description": "Get exclusive UC crates and skins."
+  },
+  {
+    "id": "2",
+    "name": "Free Fire",
+    "icon": "ic_game_ff",
+    "coupon": "FF-JANUS-ELITE",
+    "description": "Unlock Elite Pass bundle discount."
+  },
+  {
+    "id": "3",
+    "name": "COD Mobile",
+    "icon": "ic_game_codm",
+    "coupon": "COD-M-XP-BOOST",
+    "description": "Double XP for 24 hours."
+  },
+  {
+    "id": "4",
+    "name": "Genshin Impact",
+    "icon": "ic_game_genshin",
+    "coupon": "PRIMO-JANUS-50",
+    "description": "50 Primogems + 5 Hero's Wit."
+  },
+  {
+    "id": "5",
+    "name": "Roblox",
+    "icon": "ic_game_roblox",
+    "coupon": "ROBUX-DISC-10",
+    "description": "10% off next Robux purchase."
+  }
+]

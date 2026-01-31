@@ -1,0 +1,26 @@
+[
+    {
+        "id": "comm1",
+        "name": "PUBG / BGMI",
+        "active": true,
+        "members": 12500
+    },
+    {
+        "id": "comm2",
+        "name": "Free Fire",
+        "active": true,
+        "members": 8400
+    },
+    {
+        "id": "comm3",
+        "name": "Genshin Impact",
+        "active": true,
+        "members": 4200
+    },
+    {
+        "id": "comm4",
+        "name": "COD Mobile",
+        "active": false,
+        "members": 1200
+    }
+]

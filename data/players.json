@@ -1,0 +1,48 @@
+{
+    "players": [
+        {
+            "id": "p1",
+            "name": "ShadowX",
+            "bio": "Competitive Free Fire player and community streamer. Focus on high-rank gameplay and daily tournaments.",
+            "games": [
+                "Free Fire",
+                "PUBG Mobile"
+            ],
+            "popularity": "Rising",
+            "imageResName": "ic_avatar_placeholder",
+            "socialLinks": {
+                "youtube": "https://youtube.com",
+                "instagram": "https://instagram.com"
+            }
+        },
+        {
+            "id": "p2",
+            "name": "ViperGaming",
+            "bio": "Official Janus Curator. Organizes weekly scrims and custom rooms for the community.",
+            "games": [
+                "COD: Mobile",
+                "Free Fire"
+            ],
+            "popularity": "Featured",
+            "imageResName": "ic_avatar_placeholder",
+            "socialLinks": {
+                "youtube": "https://youtube.com",
+                "facebook": "https://facebook.com"
+            }
+        },
+        {
+            "id": "p3",
+            "name": "Mystic_Aura",
+            "bio": "Casual streamer and content creator. Loving the vibes and the new updates!",
+            "games": [
+                "Genshin Impact",
+                "Minecraft"
+            ],
+            "popularity": "New",
+            "imageResName": "ic_avatar_placeholder",
+            "socialLinks": {
+                "instagram": "https://instagram.com"
+            }
+        }
+    ]
+}

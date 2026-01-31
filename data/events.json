@@ -1,0 +1,16 @@
+[
+    {
+        "id": "e1",
+        "title": "Weekend Rank Push",
+        "description": "Join the community for a squad rank push marathon.",
+        "date": "2026-02-05",
+        "active": true
+    },
+    {
+        "id": "e2",
+        "title": "Creator Meetup",
+        "description": "Live stream with featured creators on Discord.",
+        "date": "2026-02-10",
+        "active": true
+    }
+]

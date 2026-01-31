@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genesis Control | Janus Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Access Gate (Lock Screen) -->
+    <div id="access-gate" class="access-gate-wrapper">
+        <div class="access-card animate-fade">
+            <img src="assets/logo.svg" class="access-logo" alt="Logo">
+            <h2>Genesis System</h2>
+            <p class="access-subtitle">Restricted Access Protocol</p>
+
+            <input type="password" id="access-code" class="access-input" placeholder="Enter Access Key">
+            <button onclick="checkAccess()" class="btn-primary" style="width: 100%;">Authenticate</button>
+            <p id="error-msg" class="input-error">Access Denied: Invalid Key</p>
+        </div>
+    </div>
+
+    <!-- Dashboard Interface -->
+    <div id="dashboard-ui" style="display: none;">
+        <div class="dashboard-layout">
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <div class="logo">
+                        <img src="assets/logo.svg" alt="Janus">
+                        <span>GENESIS</span>
+                    </div>
+                </div>
+
+                <div class="nav-item active" onclick="switchTab('app_config')">
+                    <span>⚙️ Configuration</span>
+                </div>
+                <div class="nav-item" onclick="switchTab('coupons')">
+                    <span>🎟 Coupons</span>
+                </div>
+                <div class="nav-item" onclick="switchTab('players')">
+                    <span>👥 Players</span>
+                </div>
+                <div class="nav-item" onclick="switchTab('communities')">
+                    <span>🌍 Communities</span>
+                </div>
+                <div class="nav-item" onclick="switchTab('events')">
+                    <span>📅 Events</span>
+                </div>
+
+                <div style="flex: 1;"></div>
+                <div class="nav-item" onclick="location.href='index.html'" style="color: #ff4d4d;">
+                    <span>✖ Log Out</span>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="main-content">
+                <div class="page-header animate-fade">
+                    <h1 id="page-title" class="dashboard-title">App Configuration</h1>
+                    <button class="btn-primary" onclick="downloadJSON()">💾 Deploy Changes</button>
+                </div>
+
+                <div id="content-area" class="animate-fade delay-1">
+                    <!-- Dynamic Content -->
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Edit Modal -->
+    <div id="edit-modal" class="modal">
+        <div class="modal-content animate-fade">
+            <h3 id="modal-title" style="margin-bottom: 24px; font-size: 1.4rem;">Edit Item</h3>
+            <div id="modal-form"></div>
+            <div class="modal-actions">
+                <button onclick="closeModal()" class="btn-cancel">Cancel</button>
+                <button onclick="saveModal()" class="btn-primary">Save Changes</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+
+</html>
